@@ -5,6 +5,7 @@ A simple To-Do List application built with React JS, Redux Saga, and Tailwind CS
 ## Screenshot App
 
 ![To-Do List App](screenshot.png)
+- **Link Preview:** https://fahmi-dot-simple-todo-list.vercel.app
 
 ## Features
 
